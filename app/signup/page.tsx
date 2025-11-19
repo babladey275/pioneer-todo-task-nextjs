@@ -128,7 +128,7 @@ export default function SignupPage() {
         </div>
 
         {/* form */}
-        <div className="w-full md:w-1/2 px-8 py-10">
+        <div className="w-full md:w-1/2 px-8 md:px-32 py-10">
           <h1 className="text-3xl font-semibold text-slate-900 text-center">
             Create your account
           </h1>
@@ -146,7 +146,7 @@ export default function SignupPage() {
             {/* First & Last name row */}
             <div className="flex gap-4">
               <div className="flex-1">
-                <label className="block text-xs font-medium text-slate-600 mb-1">
+                <label className="block text-xs font-semibold text-slate-600 mb-1">
                   First Name
                 </label>
                 <input
@@ -162,7 +162,7 @@ export default function SignupPage() {
               </div>
 
               <div className="flex-1">
-                <label className="block text-xs font-medium text-slate-600 mb-1">
+                <label className="block text-xs font-semibold text-slate-600 mb-1">
                   Last Name
                 </label>
                 <input
@@ -180,7 +180,7 @@ export default function SignupPage() {
 
             {/* Email */}
             <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
+              <label className="block text-xs font-semibold text-slate-600 mb-1">
                 Email
               </label>
               <input
@@ -196,7 +196,7 @@ export default function SignupPage() {
 
             {/* Password */}
             <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
+              <label className="block text-xs font-semibold text-slate-600 mb-1">
                 Password
               </label>
               <input
@@ -214,7 +214,7 @@ export default function SignupPage() {
 
             {/* Confirm password */}
             <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
+              <label className="block text-xs font-semibold text-slate-600 mb-1">
                 Confirm Password
               </label>
               <input

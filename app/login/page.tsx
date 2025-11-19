@@ -44,7 +44,7 @@ export default function LoginPage() {
         sessionStorage.setItem("refreshToken", refresh);
       }
 
-      router.push("/todos");
+      router.push("/dashboard/todos");
     } catch (err: unknown) {
       setError("Login failed. Check your credentials.");
     } finally {
@@ -66,7 +66,7 @@ export default function LoginPage() {
         </div>
 
         {/* form */}
-        <div className="w-full md:w-1/2 px-8 py-10 md:py-20">
+        <div className="w-full md:w-1/2 px-8 md:px-36 py-10 md:py-20">
           <h1 className="text-2xl font-semibold text-slate-900 text-center">
             Log in to your account
           </h1>
@@ -81,7 +81,7 @@ export default function LoginPage() {
           <form onSubmit={handleSubmit} className="space-y-4">
             {/* Email */}
             <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
+              <label className="block text-xs font-semibold text-slate-600 mb-1">
                 Email
               </label>
               <input
@@ -95,7 +95,7 @@ export default function LoginPage() {
 
             {/* Password */}
             <div>
-              <label className="block text-xs font-medium text-slate-600 mb-1">
+              <label className="block text-xs font-semibold text-slate-600 mb-1">
                 Password
               </label>
               <input
