@@ -1,12 +1,23 @@
 "use client";
 
-import { useState, FormEvent } from "react";
+import { useState, FormEvent, useEffect } from "react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 import api from "@/lib/api";
 
 export default function LoginPage() {
   const router = useRouter();
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+
+    const token =
+      localStorage.getItem("accessToken") ||
+      sessionStorage.getItem("accessToken");
+
+    if (token) {
+      router.replace("/dashboard/todos");
+    }
+  }, [router]);
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -44,7 +55,7 @@ export default function LoginPage() {
         sessionStorage.setItem("refreshToken", refresh);
       }
 
-      router.push("/dashboard/todos");
+      router.replace("/dashboard/todos");
     } catch (err: unknown) {
       setError("Login failed. Check your credentials.");
     } finally {

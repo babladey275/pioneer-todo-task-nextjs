@@ -127,14 +127,14 @@ function SortableTodoCard({
         <div className="flex items-center gap-2">
           <button
             onClick={onEdit}
-            className="h-7 w-7 rounded-md border border-slate-200 bg-slate-50 flex items-center justify-center text-[12px] text-blue-600 hover:bg-blue-50"
+            className="h-7 w-7 rounded-md border border-slate-200 bg-blue-50 flex items-center justify-center text-[12px] text-blue-600 hover:bg-blue-50"
             title="Edit"
           >
             ✏️
           </button>
           <button
             onClick={onDelete}
-            className="h-7 w-7 rounded-md border border-slate-200 bg-slate-50 flex items-center justify-center text-[12px] text-red-500 hover:bg-red-50"
+            className="h-7 w-7 rounded-md border border-slate-200 bg-blue-50 flex items-center justify-center text-[12px] text-red-500 hover:bg-red-50"
             title="Delete"
           >
             🗑
@@ -143,12 +143,12 @@ function SortableTodoCard({
       </div>
 
       {/* Completed toggle (simple link) */}
-      <button
+      {/* <button
         onClick={onToggleComplete}
         className="self-start mt-1 text-[11px] text-blue-600 hover:underline"
       >
         {todo.is_completed ? "Mark as incomplete" : "Mark as completed"}
-      </button>
+      </button> */}
     </article>
   );
 }
